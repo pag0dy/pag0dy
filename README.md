@@ -1,10 +1,10 @@
 ### Hi!! 👋
 -------
-My name is Paulina Godoy, Fullstack Python developer and BIM tech specialist from Chile. I'm currently working as a backend developer for [Talana](https://web.talana.com/). I love to learn new things and help solve problems using open source tools. I'm always looking to collaborate with interesting projects, so feel free to contact me so we can have a chat!💬
+My name is Paulina Godoy, Python developer and BIM tech specialist from Chile. I'm currently working as a backend developer for [Talana](https://web.talana.com/), and studying Artificial Intelligence Engineering at [Universidad Mayor](https://www.umayor.cl). I'm very interested in ethics, philosophy and how that relates to technology. I'm always looking to collaborate with interesting projects, specially in ethical and responsible technology, so feel free to contact me so we can have a chat!💬
 
 ---
 #### My Work
-* [iX web](https://pag0dy.pythonanywhere.com/) :  Simple website that allows uploading information from IFC files to a PostgreSQL database and exporting a structured xlsx report, using the [IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell) library.
+* [Quimicalc](https://quimicalc.onrender.com/): Web App that helps you make some basic Chemistry calculations.
 * [iX Desktop](https://github.com/pag0dy/iX) : A small python application to extract information from IFC files, producing a structured excel workbook.
 * [Speecho](https://github.com/pag0dy/new-speecho) : A FastAPI application that uses Whisper.ai to transcript audio notes in spanish to docx text files. Currently working on the front-end for this little project.
 
@@ -14,14 +14,11 @@ My name is Paulina Godoy, Fullstack Python developer and BIM tech specialist fro
 * Python
 * Django
 * FastAPI
-* Flask
-* JavaScript
-* AJAX
+* Basic JavaScript
+* Basic Golang
 * MySQL
 * PostgreSQL
-* HTML
-* CSS
-* Bootstrap
+* MongoDB
 
 ---
 #### Languages 🎙️
@@ -32,14 +29,14 @@ My name is Paulina Godoy, Fullstack Python developer and BIM tech specialist fro
 ---
 #### Currently Learning 📖
 
-* Cloud Architecture
-* JavaScript frameworks
+* Math for Machine Learning
+* Philosophy of technology
+* Microcontrollers
 
 ---
 #### Other Interests
 
-* Illustration 🖊️
-* Photography 📷
+* Reading 📚
 * Pets 🐈 🐕
 * Nature 🌳
 * Soccer ⚽
