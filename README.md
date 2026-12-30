@@ -1,9 +1,10 @@
 ### Hi!! 👋
 -------
-My name is Paulina Godoy, Python developer and BIM tech specialist from Chile. I'm currently working as a backend developer for [Talana](https://web.talana.com/), and studying Artificial Intelligence Engineering at [Universidad Mayor](https://www.umayor.cl). I'm very interested in ethics, philosophy and how that relates to technology. I'm always looking to collaborate with interesting projects, specially in ethical and responsible technology, so feel free to contact me so we can have a chat!💬
+My name is Paulina Godoy, Python developer and BIM tech specialist from Chile. I'm currently a independent consultant for [CTEC](https://ctecinnovacion.cl/), and studying Artificial Intelligence Engineering at [Universidad Mayor](https://www.umayor.cl). I'm very interested in ethics, philosophy and how that relates to technology. I'm always looking to collaborate with interesting projects, specially in ethical and responsible technology, so feel free to contact me so we can have a chat!💬
 
 ---
 #### My Work
+* [EstratoBIM](https://github.com/pag0dy/estrato-bim): Web app to visualize and query IFC files. Works on your browser, your hardware, without uploading anything to the internet.
 * [Quimicalc](https://quimicalc.onrender.com/): Web App that helps you make some basic Chemistry calculations.
 * [iX Desktop](https://github.com/pag0dy/iX) : A small python application to extract information from IFC files, producing a structured excel workbook.
 * [Speecho](https://github.com/pag0dy/new-speecho) : A FastAPI application that uses Whisper.ai to transcript audio notes in spanish to docx text files. Currently working on the front-end for this little project.
